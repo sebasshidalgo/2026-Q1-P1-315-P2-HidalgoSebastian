@@ -223,8 +223,7 @@ def exportar_csv(productos):
         print("No hay productos registrados en la base. Intente agregándolos.")
         return
     with open(ARCHIVO_CSV, "w", newline="") as archivo:
-        archivo.write("id, nombre, categoria, precio, stock\n")
-
+        archivo.write("id,nombre,categoria,precio,stock\n")
         for producto in productos:
-            archivo.write(f"{producto["id"]}, {producto["nombre"]}, {producto["categoria"]}, {producto["precio"]}, {producto["stock"]}\n")
+            archivo.write(f"{producto['id']},{producto['nombre']},{producto['categoria']},{producto['precio']},{producto['stock']}\n")
     print(f"Reporte exportado a: '{ARCHIVO_CSV}'.")
