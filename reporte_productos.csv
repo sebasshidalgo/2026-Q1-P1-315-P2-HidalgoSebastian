@@ -1,0 +1,5 @@
+id, nombre, categoria, precio, stock
+3, Gaseosa Cola 2.25L, Bebidas, 3200, 12
+5, Pepsi, Bebidas, 1000.0, 20
+1001, Pepas Don Satur, Galletitas, 1230.0, 1
+6, Salame Paladini, Fiambres, 1000.0, 150

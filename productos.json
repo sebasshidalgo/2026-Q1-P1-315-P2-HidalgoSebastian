@@ -1,0 +1,30 @@
+[
+    {
+        "id": 3,
+        "nombre": "Gaseosa Cola 2.25L",
+        "categoria": "Bebidas",
+        "precio": 3200,
+        "stock": 12
+    },
+    {
+        "id": 5,
+        "nombre": "Pepsi",
+        "categoria": "Bebidas",
+        "precio": 1000.0,
+        "stock": 20
+    },
+    {
+        "id": 1001,
+        "nombre": "Pepas Don Satur",
+        "categoria": "Galletitas",
+        "precio": 1230.0,
+        "stock": 1
+    },
+    {
+        "id": 6,
+        "nombre": "Salame Paladini",
+        "categoria": "Fiambres",
+        "precio": 1000.0,
+        "stock": 150
+    }
+]
